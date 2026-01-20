@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="pass-card">
+      <h3>SecurePass <span class="badge">v2.0</span></h3>
+      <div class="output">
+        <input type="text" id="pass-output" readonly />
+        <button onclick="copyPass()">Copy</button>
+      </div>
+      <div class="strength-meter"><div id="strength-bar"></div></div>
+      <div class="settings">
+        <input type="range" id="length" min="8" max="32" value="16" />
+        <label>Length: <span id="length-val">16</span></label>
+        <button class="gen-btn" onclick="generate()">Generate New Key</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
